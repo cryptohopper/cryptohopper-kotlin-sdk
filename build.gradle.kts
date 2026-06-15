@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.3.21"
+    kotlin("jvm") version "2.4.0"
     `java-library`
     `maven-publish`
 }
@@ -27,16 +27,16 @@ dependencies {
     // OkHttp — battle-tested HTTP client with built-in connection pooling and
     // a small footprint. Same library the legacy Android SDK uses, so users
     // migrating between SDKs see no transport-level surprises.
-    api("com.squareup.okhttp3:okhttp:5.3.2")
+    api("com.squareup.okhttp3:okhttp:5.4.0")
 
     // kotlinx-serialization for typed JSON without reflection at runtime.
     api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
     // Kotlin coroutines: every API method is a `suspend fun`.
-    api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
+    api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
 
     testImplementation("org.jetbrains.kotlin:kotlin-test")
-    testImplementation("com.squareup.okhttp3:mockwebserver:5.3.2")
-    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2")
+    testImplementation("com.squareup.okhttp3:mockwebserver:5.4.0")
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
 }
 
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile> {
